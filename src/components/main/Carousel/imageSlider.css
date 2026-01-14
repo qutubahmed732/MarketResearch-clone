@@ -1,0 +1,16 @@
+.image-slider-container {
+  margin: 0 auto;
+  width: 100%;
+  height: 100%;
+}
+
+.image-slider-container .slick-list,
+.image-slider-container .slick-track,
+.image-slider-container .slick-slide > div {
+  height: 100%;
+}
+
+.image-slider-container .slick-prev:before,
+.image-slider-container .slick-next:before {
+  color: black;
+}
